@@ -1,5 +1,5 @@
 export const ESCROW_ADDRESS = "0x1DfB7820e2dA2667FD021bF70B6168d21b063a60";
-export const API_BASE_URL = "http://localhost:8787";
+export const API_BASE_URL = "https://phonepc.onrender.com";
 
 export const ERC20_ABI = [
   "function approve(address spender, uint256 amount) external returns (bool)",
