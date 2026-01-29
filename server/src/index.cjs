@@ -30,6 +30,7 @@ const ALLOWED_ORIGINS = new Set([
   "http://127.0.0.1:5173",
   "http://localhost:3000",
   "http://127.0.0.1:3000",
+  "https://phonepc.vercel.app"
 ]);
 
 if (!RPC_URL || !ESCROW_ADDRESS || !SERVER_SIGNER_PK) {
