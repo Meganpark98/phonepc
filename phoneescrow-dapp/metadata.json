@@ -1,0 +1,5 @@
+{
+  "name": "PhoneEscrow DApp",
+  "description": "Send ERC20 tokens to a phone number via an escrow smart contract.",
+  "requestFramePermissions": []
+}
